@@ -22,4 +22,5 @@ Aladi, C. C. (2024). Web application security: A pragmatic exposé.
     testing
     
     main
-    
+    (images/dtrap-2023-0045-f01.jpg)
+    (images/dtrap-2023-0045-f02.jpg)
